@@ -1,0 +1,4 @@
+noisy_path,clean_path
+processed/final_train/noisy/293.wav,processed/final_train/clean/293.wav
+processed/final_train/noisy/1511.wav,processed/final_train/clean/1511.wav
+processed/final_train/noisy/1706.wav,processed/final_train/clean/1706.wav
